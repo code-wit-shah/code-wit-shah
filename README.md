@@ -1,16 +1,21 @@
-## 💫 About Me:
 <h1 align="center">Hi 👋, I'm M Shahbaz</h1>
-<h3 align="center">🎓 AI/ML Engineer | 🤖 Generative AI Enthusiast | 🧠 Data Scientist</h3>
 
-- 🔭 I’m currently working on **as an AI/ML Engineer**
+<h3 align="center">🎓 AI/ML Engineer | 🤖 Generative AI Enthusiast | 🧠 Data Scientist | 📊 Data Analyst</h3>
 
-- 🌱 I’m currently learning about ****LangChain**, **Agentic AI**, and **LLMs Deployment****
+* 🔭 I’m currently working as an **AI/ML Engineer & Data Scientist**
 
-- 👯 I specialize in ****Machine Learning**, **Deep Learning**, **NLP**,**CV** and **Generative AI****
+* 🌱 I’m currently learning about **LangChain**, **Agentic AI**, **LLMs Deployment**, and **Generative AI**
+  📊 I’m currently learning on **Data Analytics**, **Data Visualization**, **Exploratory Data Analysis (EDA)**, and **Business Intelligence**
+* 👯 I specialize in **Artificial Intelligence**,**Machine Learning**, **Deep Learning**, **NLP**, **Computer Vision (CV)**, **Generative AI**, and **Data Analytics**
 
-- 📊 ML Libraries **`Scikit-learn`, `PyTorch`, `TensorFlow`, `Pandas`, `Numpy`,`OpenCV`**,`
+* 📊 **ML & Data Libraries:** `Scikit-learn`, `PyTorch`, `TensorFlow`, `Pandas`, `NumPy`, `OpenCV`
 
-- ⚙️ Tools **⚙️ Experienced with Python, SQL, Scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM, Pandas, NumPy, OpenCV, Transformers, SpaCy, NLTK, LangChain, LlamaIndex, AutoGPT, Hugging Face, OpenAI API, FastAPI, Flask, Streamlit, Gradio, Docker, Git, MLflow, Weights & Biases, DVC, MongoDB, PostgreSQL, Pinecone, ChromaDB, FAISS, Google Colab, VS Code, Jupyter Notebook — currently diving deep into Agentic AI, LLMs, Generative AI, MLOps, and Cloud Deployment.**
+* ⚙️ **Tools & Technologies:** `Python`, `SQL`, `Scikit-learn`, `TensorFlow`, `PyTorch`, `XGBoost`, `LightGBM`, `Pandas`, `NumPy`, `OpenCV`, `Transformers`, `SpaCy`, `NLTK`, `LangChain`, `LlamaIndex`, `AutoGPT`, `Hugging Face`, `OpenAI API`, `FastAPI`, `Flask`, `Streamlit`, `Gradio`, `Docker`, `Git`, `MLflow`, `Weights & Biases`, `DVC`, `MongoDB`, `PostgreSQL`, `Pinecone`, `ChromaDB`, `FAISS`, `Google Colab`, `VS Code`, `Jupyter Notebook`
+
+* 📈 **Data Analytics:** `Excel`, `SQL`, `Pandas`, `NumPy`, `Matplotlib`, `Seaborn`, `Data Cleaning`, `Data Visualization`, `Exploratory Data Analysis (EDA)`, `Statistical Analysis`, and `Dashboarding`
+
+* 🚀 Currently diving deeper into **Agentic AI, LLMs, Generative AI, MLOps, Data Analytics, and Cloud Deployment**
+
 
 
 
