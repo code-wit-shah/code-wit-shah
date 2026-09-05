@@ -5,7 +5,7 @@
 * 🔭 I’m currently working as an **AI/ML Engineer & Data Scientist**
 
 * 🌱 I’m currently learning about **LangChain**, **Agentic AI**, **LLMs Deployment**, and **Generative AI**
-  📊 I’m currently learning on **Data Analytics**, **Data Visualization**, **Exploratory Data Analysis (EDA)**, and **Business Intelligence**
+*  📊 I’m currently learning on **Data Analytics**, **Data Visualization**, **Exploratory Data Analysis (EDA)**, and **Business Intelligence**
 * 👯 I specialize in **Artificial Intelligence**,**Machine Learning**, **Deep Learning**, **NLP**, **Computer Vision (CV)**, **Generative AI**, and **Data Analytics**
 
 * 📊 **ML & Data Libraries:** `Scikit-learn`, `PyTorch`, `TensorFlow`, `Pandas`, `NumPy`, `OpenCV`
