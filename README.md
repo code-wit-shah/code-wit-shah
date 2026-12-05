@@ -2,7 +2,7 @@
 
 <h3 align="center">🎓 AI/ML Engineer | 🤖 Generative AI Enthusiast | 🧠 Data Scientist | 📊 Data Analyst</h3>
 
-* 🔭 I’m currently working as an **AI/ML Engineer & Data Scientist**
+* 🔭 I’m currently working as an **AI/ML Engineer & Data Scientist & AI Automation Expert **
 
 * 🌱 I’m currently learning about **LangChain**, **Agentic AI**, **LLMs Deployment**, and **Generative AI**
 *  📊 I’m currently learning on **Data Analytics**, **Data Visualization**, **Exploratory Data Analysis (EDA)**, and **Business Intelligence**
